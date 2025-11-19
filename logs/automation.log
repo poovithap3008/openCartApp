@@ -1,0 +1,196 @@
+20:00:11.256 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:00:15.401 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:00:15.949 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:00:26.210 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+20:00:28.399 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+20:01:47.114 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:01:50.964 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:01:51.528 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:01:51.767 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+20:01:51.915 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+20:01:52.974 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+20:04:59.069 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:05:03.501 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:05:04.519 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:06:04.438 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:06:07.520 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:06:11.426 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:07:01.285 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:07:05.102 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:07:07.682 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:09:35.344 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:09:38.997 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:09:41.455 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:10:00.148 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:10:06.584 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:10:09.425 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:14:13.695 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:14:17.161 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:14:19.658 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:17:03.294 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:17:07.489 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:17:10.024 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:17:10.277 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+20:17:10.437 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+20:17:11.559 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+22:30:17.957 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+22:33:15.035 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+22:36:41.646 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+22:51:35.317 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+22:52:44.654 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+22:53:48.166 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+22:53:52.058 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+22:53:59.116 [main] INFO  testCases.TC_003_LoginDDT -**** Finished TC_003_LoginDDT *****
+22:53:59.126 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+22:54:14.360 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+22:54:30.109 [main] INFO  testCases.TC_003_LoginDDT -**** Finished TC_003_LoginDDT *****
+01:12:22.597 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\grouping.xml
+
+01:12:32.327 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+01:12:32.509 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+01:12:33.252 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+01:12:33.255 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+01:12:36.031 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+01:12:36.031 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+01:12:36.137 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+01:12:40.763 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+01:12:43.507 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+01:12:43.775 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+01:12:43.939 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+01:12:45.228 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+11:45:21.588 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\grouping.xml
+
+11:45:27.489 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+11:45:27.700 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+11:45:28.273 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+11:45:28.275 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+11:45:30.583 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+11:45:30.583 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+11:45:30.704 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+11:45:34.033 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+11:45:36.727 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+11:45:37.049 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+11:45:37.235 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+11:45:38.450 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+11:47:17.892 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\grouping.xml
+
+11:47:23.096 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+11:47:23.314 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+11:47:23.929 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+11:47:23.932 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+11:47:26.289 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+11:47:26.290 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+11:47:26.387 [main] ERROR testCases.TC001_AccountRegistrationTest -Test is failed
+11:47:30.956 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+11:47:33.646 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+11:47:33.921 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+11:47:34.108 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+11:47:35.185 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+12:00:45.811 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\test-output\testng-failed.xml
+
+12:00:50.926 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+12:00:51.118 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+12:00:51.706 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+12:00:51.710 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+12:00:54.372 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+12:00:54.372 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+12:00:54.469 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+20:45:55.091 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:46:02.512 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+20:46:04.769 [main] INFO  testCases.TC_003_LoginDDT -**** Finished TC_003_LoginDDT *****
+20:46:04.789 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+20:46:15.365 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+20:46:27.285 [main] INFO  testCases.TC_003_LoginDDT -**** Finished TC_003_LoginDDT *****
+20:46:53.716 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\testng.xml
+
+20:46:58.241 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+20:47:00.709 [main] INFO  testCases.TC_003_LoginDDT -**** Finished TC_003_LoginDDT *****
+20:47:00.731 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+20:47:11.302 [main] INFO  testCases.TC_003_LoginDDT -**** Starting TC_003_LoginDDT *****
+20:51:08.621 [main] INFO  org.testng.internal.Utils -[TestNG] Running:
+  C:\Users\poovi\eclipse-workspace\openCartApp\parallelCross.xml
+
+20:51:12.889 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+20:51:13.281 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+20:51:14.114 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+20:51:14.117 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+20:51:15.917 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+20:51:16.063 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+20:51:16.614 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+20:51:16.614 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+20:51:16.650 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+20:51:16.651 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+20:51:16.700 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+20:01:23.623 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+20:01:23.761 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+20:01:24.280 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+20:01:24.283 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+20:01:26.053 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+20:01:26.054 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+20:01:26.136 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+20:01:29.232 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:01:31.731 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:01:31.952 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+20:01:32.126 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+20:01:32.999 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+20:29:30.393 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+20:29:30.567 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+20:29:31.054 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+20:29:31.057 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+20:29:33.061 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+20:29:33.062 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+20:29:33.137 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+20:29:36.447 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:29:39.010 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:29:39.476 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+20:29:39.732 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+20:29:40.812 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
+20:39:12.773 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Starting TC001_AccountRegistrationTest*******************
+20:39:12.943 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on My Account
+20:39:13.458 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on Register Link
+20:39:13.460 [main] INFO  testCases.TC001_AccountRegistrationTest -Providing Customer Details
+20:39:15.737 [main] INFO  testCases.TC001_AccountRegistrationTest -Clicked on continue Button
+20:39:15.737 [main] INFO  testCases.TC001_AccountRegistrationTest -Validated expected Message
+20:39:15.815 [main] INFO  testCases.TC001_AccountRegistrationTest -*************Completed TC001_AccountRegistrationTest*******************
+20:39:18.995 [main] INFO  testCases.TC_002_Login_Test -**************Starting TC_002_LoginTest******************
+20:39:21.653 [main] INFO  testCases.TC_002_Login_Test -INPUT EMAIL
+20:39:22.040 [main] INFO  testCases.TC_002_Login_Test -INPUT PASSWORD
+20:39:22.213 [main] INFO  testCases.TC_002_Login_Test -CLICKING ON LOGIN!!!
+20:39:23.264 [main] INFO  testCases.TC_002_Login_Test -**************Ending TC_002_LoginTest******************
